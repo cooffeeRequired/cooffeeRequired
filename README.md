@@ -81,6 +81,10 @@ No languages
 ## 📝 Recent Commits (profile repo)
 
 <!-- COMMITS-START -->
+**🔧 chore** (02. 12. 26 06:23)
+> chore: auto-update README (WakaTime + GitHub)
+by **github-actions[bot]** • [view commit](https://github.com/cooffeeRequired/cooffeeRequired/commit/01ff768e1bc7f00648cfb8c89c37f170b556f3d1)
+
 **🔧 chore** (01. 12. 26 08:12)
 > chore: auto-update README (WakaTime + GitHub)
 by **github-actions[bot]** • [view commit](https://github.com/cooffeeRequired/cooffeeRequired/commit/85dd7ae6a771ffbf8146c18efbb7d5a7b33dd3a6)
@@ -96,10 +100,6 @@ by **github-actions[bot]** • [view commit](https://github.com/cooffeeRequired/
 **🔧 chore** (29. 11. 26 23:32)
 > chore: auto-update README (WakaTime + GitHub)
 by **github-actions[bot]** • [view commit](https://github.com/cooffeeRequired/cooffeeRequired/commit/db1acc4a05841e3afd0922bef4e0db0c6dcaa41e)
-
-**🔧 chore** (29. 11. 26 17:20)
-> chore: auto-update README (WakaTime + GitHub)
-by **github-actions[bot]** • [view commit](https://github.com/cooffeeRequired/cooffeeRequired/commit/7721a281ee03d0ecaa45a2987a17bbee0475bd38)
 
 
 <!-- COMMITS-END -->
